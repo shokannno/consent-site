@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>名刺 | CONSENT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --color-bg: #ffffff;
+    --color-dark: #1b1b1d;
+    --color-dark-soft: #2c2c2f;
+    --color-gray: #55565c;
+    --color-gray-light: #8a8b91;
+    --color-line: #e4e4e7;
+    --color-accent: #c5a028;
+    --font-heading: "Zen Kaku Gothic New", sans-serif;
+    --font-sans: "Noto Sans JP", sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: var(--font-sans);
+    background: #f1f1f3;
+    padding: 48px 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page-title {
+    text-align: center;
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--color-dark);
+    margin-bottom: 8px;
+  }
+
+  .page-note {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--color-gray-light);
+    margin-bottom: 40px;
+  }
+
+  .print-btn {
+    display: block;
+    margin: 0 auto 40px;
+    padding: 12px 28px;
+    background: var(--color-dark);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-family: var(--font-sans);
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .print-btn:hover { background: var(--color-dark-soft); }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+  }
+
+  .card {
+    width: 91mm;
+    height: 55mm;
+    border-radius: 6px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ---------- 表面（ロゴ面） ---------- */
+  .card-front {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 6mm 6mm 15mm;
+    border: 1px solid var(--color-line);
+  }
+
+  .card-front .logo {
+    font-family: var(--font-heading);
+    font-weight: 900;
+    font-size: 26px;
+    letter-spacing: 0.04em;
+    color: var(--color-dark);
+  }
+  .card-front .logo span { color: var(--color-accent); }
+
+  .card-front .tagline {
+    margin-top: 7px;
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+    color: var(--color-gray);
+  }
+
+  .card-front .submessage {
+    margin-top: 8px;
+    font-family: var(--font-heading);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--color-dark);
+  }
+
+  .scene-front {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* ---------- 裏面（情報面） ---------- */
+  .card-back {
+    background: #fff;
+    padding: 7mm 8mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    border: 1px solid var(--color-line);
+  }
+
+  .card-back .brand {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--color-dark);
+    letter-spacing: 0.03em;
+  }
+  .card-back .brand span { color: var(--color-accent); }
+
+  .card-back .person {
+    margin-top: 10px;
+  }
+  .card-back .person .name {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 19px;
+    color: var(--color-dark);
+    letter-spacing: 0.04em;
+  }
+  .card-back .person .romaji {
+    margin-top: 2px;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    color: var(--color-gray-light);
+    text-transform: uppercase;
+  }
+  .card-back .person .title {
+    margin-top: 6px;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    color: var(--color-accent);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .card-back .contact {
+    border-top: 1px solid var(--color-line);
+    padding-top: 6px;
+    font-size: 9px;
+    color: var(--color-gray);
+    line-height: 1.7;
+  }
+  .card-back .contact .placeholder {
+    color: var(--color-gray-light);
+    font-style: italic;
+  }
+
+  .scene-back {
+    position: absolute;
+    top: 6mm;
+    right: 6mm;
+    width: 24mm;
+    height: auto;
+    opacity: 0.9;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page-title, .page-note, .print-btn { display: none; }
+    .cards { gap: 10mm; }
+    .card { box-shadow: none; border: 1px solid var(--color-line); }
+  }
+</style>
+</head>
+<body>
+
+<p class="page-title">CONSENT 名刺デザイン</p>
+<p class="page-note">菅野翔様 / Creative Director — 91mm × 55mm（標準サイズ）</p>
+<button class="print-btn" onclick="window.print()">印刷する</button>
+
+<div class="cards">
+
+  <!-- ===== 表面 ===== -->
+  <div class="card card-front">
+    <p class="logo">CON<span>SENT</span></p>
+    <p class="tagline">BEAUTY SALON × STYLIST MATCHING</p>
+    <p class="submessage">新しい航路へ、舵を切る。</p>
+
+    <!-- ヨット・海・陽のイラスト -->
+    <svg class="scene-front" viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="330" cy="30" r="16" stroke="#c5a028" stroke-width="1.6" fill="none"/>
+      <path d="M190 20 L190 92" stroke="#1b1b1d" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M190 24 L230 86 L190 86 Z" stroke="#1b1b1d" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+      <path d="M190 34 L162 86 L190 86 Z" stroke="#8a8b91" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity="0.8"/>
+      <path d="M146 92 C164 104 216 104 234 92 L226 100 C208 110 172 110 154 100 Z" stroke="#1b1b1d" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+      <path d="M10 112 Q35 102 60 112 T110 112 T160 112 T210 112 T260 112 T310 112 T360 112" stroke="#8a8b91" stroke-width="1.2" fill="none" opacity="0.45"/>
+      <path d="M10 123 Q35 115 60 123 T110 123 T160 123 T210 123 T260 123 T310 123 T360 123" stroke="#c5a028" stroke-width="1.2" fill="none" opacity="0.6"/>
+    </svg>
+  </div>
+
+  <!-- ===== 裏面 ===== -->
+  <div class="card card-back">
+    <p class="brand">CON<span>SENT</span></p>
+
+    <!-- ヨット・海・陽のイラスト（裏面アクセント） -->
+    <svg class="scene-back" viewBox="0 0 160 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="128" cy="24" r="12" stroke="#c5a028" stroke-width="1.6" fill="none"/>
+      <path d="M70 14 L70 66" stroke="#1b1b1d" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M70 18 L96 62 L70 62 Z" stroke="#1b1b1d" stroke-width="1.5" stroke-linejoin="round" fill="none" opacity="0.75"/>
+      <path d="M70 26 L52 62 L70 62 Z" stroke="#8a8b91" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity="0.6"/>
+      <path d="M44 66 C56 75 92 75 104 66 L98 72 C86 79 62 79 50 72 Z" stroke="#1b1b1d" stroke-width="1.5" stroke-linejoin="round" fill="none" opacity="0.75"/>
+      <path d="M4 82 Q16 76 28 82 T52 82 T76 82 T100 82 T124 82 T148 82" stroke="#c5a028" stroke-width="1.2" fill="none" opacity="0.6"/>
+    </svg>
+
+    <div class="person">
+      <p class="name">菅野翔</p>
+      <p class="romaji">Sho Kanno</p>
+      <p class="title">Creative Director</p>
+    </div>
+    <div class="contact">
+      Email：<span class="placeholder">your-email@example.com</span><br>
+      Web：<span class="placeholder">https://example.com</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

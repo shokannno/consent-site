@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>加盟店サロン | CONSENT</title>
+<meta name="description" content="CONSENTに加盟いただいている美容院のご紹介。空席時間を活用し、美容師とのマッチングを行っています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== ヘッダー ===== -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">CON<span>SENT</span></a>
+
+    <nav class="nav" id="nav">
+      <ul class="nav-list">
+        <li><a href="index.html#concept">コンセプト</a></li>
+        <li><a href="salons.html">加盟店サロン</a></li>
+        <li><a href="index.html#faq">よくある質問</a></li>
+        <li><a href="index.html#reserve" class="nav-cta">無料相談</a></li>
+      </ul>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== ページヒーロー ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-eyebrow light">PARTNER SALONS</p>
+      <h1>加盟店サロン</h1>
+      <p>CONSENTに加盟いただいている美容院をご紹介します。空席時間を活用し、美容師とのマッチングを行っている店舗様です。</p>
+      <ul class="trust-badges is-centered">
+        <li>加盟審査済みの店舗のみ掲載</li>
+        <li>受け入れ条件は店舗様が設定</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== サロン一覧 ===== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="filter-tabs" role="tablist" aria-label="エリアで絞り込み">
+        <button class="filter-tab is-active" data-area="all">すべて</button>
+        <button class="filter-tab" data-area="tokyo">東京</button>
+        <button class="filter-tab" data-area="yokohama">横浜</button>
+        <button class="filter-tab" data-area="osaka">大阪</button>
+        <button class="filter-tab" data-area="fukuoka">福岡</button>
+      </div>
+
+      <div class="salon-grid">
+
+        <div class="salon-card" data-area="tokyo">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop" alt="salon 1の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">空席あり</span>
+            <h3>SALON NOIR 渋谷店</h3>
+            <p class="salon-area">東京都渋谷区</p>
+            <p class="salon-desc">落ち着いた雰囲気のプライベートサロン。平日昼の空席を中心に受け入れ中です。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+        <div class="salon-card" data-area="tokyo">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=800&auto=format&fit=crop" alt="salon 2の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">空席あり</span>
+            <h3>HAIR STUDIO LAPIS 新宿店</h3>
+            <p class="salon-area">東京都新宿区</p>
+            <p class="salon-desc">駅近の好立地。土日の空席枠を美容師様に開放しています。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+        <div class="salon-card" data-area="yokohama">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=800&auto=format&fit=crop" alt="salon 3の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">募集中</span>
+            <h3>CHAIR & Co. 横浜店</h3>
+            <p class="salon-area">神奈川県横浜市</p>
+            <p class="salon-desc">複数チェアを備えた広々とした店内。独立準備中の美容師様にもおすすめです。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+        <div class="salon-card" data-area="osaka">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=800&auto=format&fit=crop" alt="salon 4の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">空席あり</span>
+            <h3>ATELIER MINATO 大阪店</h3>
+            <p class="salon-area">大阪府大阪市</p>
+            <p class="salon-desc">ナチュラルテイストの内装。平日夜の時間帯を中心にマッチング実績があります。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+        <div class="salon-card" data-area="fukuoka">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=800&auto=format&fit=crop" alt="salon 5の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">募集中</span>
+            <h3>GRANDE HAIR 福岡天神店</h3>
+            <p class="salon-area">福岡県福岡市</p>
+            <p class="salon-desc">天神エリアの好立地サロン。新規加盟いただいた店舗様です。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+        <div class="salon-card" data-area="tokyo">
+          <div class="salon-card-media">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop" alt="salon 6の内観" loading="lazy">
+          </div>
+          <div class="salon-card-body">
+            <span class="salon-tag">空席あり</span>
+            <h3>BARBER WORKS 池袋店</h3>
+            <p class="salon-area">東京都豊島区</p>
+            <p class="salon-desc">メンズ特化のバーバースタイルサロン。隙間時間の空席を複数ご用意しています。</p>
+            <a href="#" class="btn btn-outline">店舗ページを見る</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cta-banner">
+        <h2 class="section-title">掲載をご希望の店舗様へ</h2>
+        <p>掲載条件は店舗様の状況に応じて個別にご案内しております。まずはお気軽にご相談ください。</p>
+        <a href="contact.html" class="btn btn-primary">無料相談を予約する</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== フッター ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-links" aria-label="サイトマップ">
+      <a href="index.html#concept">コンセプト</a>
+      <a href="salons.html">加盟店サロン</a>
+      <a href="index.html#faq">よくある質問</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </nav>
+    <div class="footer-inner">
+      <p class="logo footer-logo">CON<span>SENT</span></p>
+      <p class="copyright">&copy; 2026 CONSENT. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== モバイル固定CTAバー ===== -->
+<div class="mobile-cta-bar">
+  <a href="contact.html" class="mobile-cta-bar-primary">無料相談を予約する</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
